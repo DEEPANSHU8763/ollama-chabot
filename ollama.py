@@ -10,9 +10,9 @@ from langchain_core.output_parsers import StrOutputParser
 
 
 ## Langsmith tracking
-os.environ["LANGCHAIN_API_KEY"]=os.getenv('LANGCHAIN_API_KEY')
-os.environ["LANGCHAIN_TRACKING_V2"]="true"
-os.environ["LANHCHAIN_PROJECT"]=os.getenv('LANGCHAIN_PROJECT')
+# os.environ["LANGCHAIN_API_KEY"]=os.getenv('LANGCHAIN_API_KEY')
+# os.environ["LANGCHAIN_TRACKING_V2"]="true"
+# os.environ["LANGCHAIN_PROJECT"]=os.getenv('LANGCHAIN_PROJECT')
 
 
 ## Prompt Template
